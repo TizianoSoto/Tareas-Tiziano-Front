@@ -1,4 +1,41 @@
 body { background-color: #FEF3C6; }
-h1 { color: #36BBA7; }
-h2 { color: #36BBA7 }
-.portada { width: 700px; height: 300px; border: 10px solid #36BBA7 }
+
+
+header { background-color: #36BBA7; display: flex; justify-content: space-between;}
+
+
+nav { background-color: azure;}
+
+
+.titulos { color: #36BBA7 }
+
+
+.titular {font-size: 100px;}
+
+
+.portada { width: 700px; 
+           height: 300px; 
+           border: 10px solid #36BBA7 }
+
+
+.logo { width: 550px; 
+        height: 300px; }
+
+
+.cajaderedes { display: flex; justify-content:}
+
+
+footer {background-color: aquamarine; display: flex;
+        justify-content: space-between ;
+        align-items: center;}
+
+
+.info { width: 350px;}
+
+
+section {background-color: cadetblue;}
+
+
+.mapa {height: 300px;
+       width: 300px;
+    }
